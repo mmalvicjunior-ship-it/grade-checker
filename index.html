@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Grade Checker</h1>
+        <p class="subtitle">Check your academic performance instantly</p>
+
+        <div class="student-input">
+            <label>Student Name</label>
+            <input type="text" id="studentNameInput" placeholder="Enter student name..." value="Malvic">
+        </div>
+
+        <div class="input-group">
+            <label>Enter Mark (0-100)</label>
+            <div class="input-wrapper">
+                <input type="number" id="markInput" placeholder="Enter mark..." min="0" max="100" value="72">
+            </div>
+        </div>
+
+        <button class="btn-check" id="checkBtn">✅ Check Grade</button>
+
+        <div class="result-card" id="resultCard">
+            <div class="result-item">
+                <span class="label">Student</span>
+                <span class="value" id="displayName">-</span>
+            </div>
+            <div class="result-item">
+                <span class="label">Mark</span>
+                <span class="value" id="displayMark">-</span>
+            </div>
+            <div class="result-item">
+                <span class="label">Grade</span>
+                <span class="value" id="displayGrade">-</span>
+            </div>
+            <div class="result-item" style="justify-content: center; border-bottom: none; padding-top: 15px;">
+                <span class="grade-badge" id="gradeBadge">-</span>
+            </div>
+        </div>
+
+        <div class="history-section" id="historySection">
+            <h3>History</h3>
+            <div id="historyList"></div>
+            <button class="clear-history" id="clearHistoryBtn">Clear History</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
